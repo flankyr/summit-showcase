@@ -54,10 +54,10 @@ Summit follows one rule: **the bookmark only moves after every upload has succee
 
 ## Who made it
 
-Built by [Usmaan Aslam](https://github.com/flankyr), a first-year Computer Engineering student at the University of Toronto, with a co-founder.
+Built by [Usmaan Aslam](https://github.com/flankyr), a first-year Computer Engineering student at the University of Toronto, with one co-developer.
 
-We built it with an AI-assisted workflow. Most of the code was written with Claude, an AI coding assistant, under our direction.
+Developed with an AI-assisted workflow.
 
 ## Rights
 
-© 2026 Usmaan Aslam and co-founder. All rights reserved. This repository is for viewing only and isn't open source.
+© 2026 Usmaan Aslam and co-developer. All rights reserved. This repository is for viewing only and isn't open source.
